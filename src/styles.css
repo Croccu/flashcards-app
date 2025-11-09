@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(180deg, #f0f4ff 0%, #e8ecf7 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  padding: 30px 40px 40px 40px;
+  text-align: center;
+  width: 420px;
+  transition: all 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-3px);
+}
+
+h1 {
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.counter {
+  color: #666;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.card {
+  border: 2px solid #007bff;
+  border-radius: 14px;
+  padding: 18px;
+  margin: 20px 0;
+  background: #f9fcff;
+  min-height: 130px;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #111;
+}
+
+.question {
+  font-weight: 600;
+  font-size: 16px;
+  color: #000;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.answer {
+  margin-top: 10px;
+  color: #333;
+  font-weight: 400;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* Lisa eristatud värvid nupugruppidele */
+
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+/* Sinine – tavalised */
+button:not(.known):not(.reset) {
+  background: #2d7ff9;
+}
+
+button:not(.known):not(.reset):hover {
+  background: #1d6be0;
+}
+
+/* Rohekas – Teadsin seda ✅ */
+button.known {
+  background: #24b47e;
+}
+
+button.known:hover {
+  background: #1e9c6f;
+}
+
+/* Punakas – Reset 🔁 */
+button.reset {
+  background: #f05a5a;
+}
+
+button.reset:hover {
+  background: #d94e4e;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.selector {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 15px;
+}
+
+.num {
+  background: #e3e7ed;
+  color: #333;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 9px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.num.active {
+  background: #007bff;
+  color: #fff;
+}
+
+.num:hover {
+  background: #0056b3;
+  color: #fff;
+}
+
+.end {
+  width: 420px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+}
+
+.end h1 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.end p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
